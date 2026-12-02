@@ -2227,7 +2227,7 @@
  SUBUNIT_PER_BATTALION_MODIFIER_DESC: "\n§L营修正添加其所列数据乘以师中目标营的数量。§!"
  DIVISION_VIEW_HAS_MEDALS: "这个师可以被§H授勋§!。\n§G点击§!打开勋章界面。"
  TIME_UNTIL_RECALL: "该师正在被召回，距召回还有$VALUE$天"
- VOLUNTEER_RECALL_BLOCKED: "§R只有当所有志愿军都具有有效的补给连接时才能召回志愿军§!"
+ VOLUNTEER_RECALL_BLOCKED: "§R只有在所有志愿军部队都拥有有效补给连接时才能召回志愿军§!"
  REPAIR_ASSIGNMENT_INFO_FACTORIES: "这是优先修理建筑而非建造的§H工厂§!数量。"
  INFO_POPUP_CLOSE_TOOLTIP: "§G右键点击§!忽略"
  COUNTRY_LEADER_FORMATTER_TRAIT: "$NAME|Y$\n$DESC$"

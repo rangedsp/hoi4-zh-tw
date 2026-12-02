@@ -1398,7 +1398,7 @@
  SOV_increase_state_reserves_ns_tt: "$SOV_modify_fyp_ns_intro$\n战略资源获取率：§G+10%§!"
  SOV_increase_state_reserves_silo_tt: "\n三个随机的地区：\n添加§G1§!个建筑位.。\n添加§Y1座储油罐§!。"
  SOV_shift_to_armaments_production_ns_tt: "$SOV_modify_fyp_ns_intro$\n§Y民用工厂§!建设速度：§R-5.00%§!\n§Y军用工厂§!建设速度：§G+10.00%§!\n\n"
- SOV_optimize_production_lines_ns_tt: "$SOV_modify_fyp_ns_intro$\n工厂产出：§G+2.00%§!\n£prod_eff 生产效率增长：§G+5.00%§!\n基础生产效率：§G+5.00%§!\n\n"
+ SOV_optimize_production_lines_ns_tt: "$SOV_modify_fyp_ns_intro$\n工厂产出：§G+10.00%§!\n£prod_eff 生产效率增长：§G+5.00%§!\n基础生产效率：§G+5.00%§!\n\n"
  SOV_steel_casting_industry_ns_tt: "$SOV_modify_fyp_ns_intro$\n工厂产出：§G+5.00%§!\n海军船坞产出：§G+5.00%§!\n\n"
  SOV_oil_production_ns_tt: "$SOV_modify_fyp_ns_intro$\n合成油：§G+5.00%§!\n从炼油厂获得的燃油：§G+5.00%§!\n\n"
  SOV_fourth_five_year_plan_ns_tt: "$SOV_modify_fyp_ns_intro$\n生活消费品工厂系数：§Y-5.0%§! \n工厂修复速度：§G+5.00%§! \n£prod_eff_cap 生产效率上限：§G+2.00%§! \n\n"

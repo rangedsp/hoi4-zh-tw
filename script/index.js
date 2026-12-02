@@ -68,6 +68,7 @@ async function convertFolder() {
    const simp = data.l_simp_chinese;
 
    if (!simp || Object.keys(data).length > 1) {
+    console.error(`error: ${inputPath}`);
     console.error("l_simp_chinese doesn't exist!");
     errors.push(data);
     return;
@@ -106,8 +107,14 @@ async function convertFolder() {
   // Wait for all conversions to complete simultaneously
   await Promise.all(conversionPromises);
 
-  await fs.writeFile(errorFile, JSON.stringify(errors), "utf-8");
-  console.log('\n🎉 All files successfully converted and saved to "./output"!');
+  if (errors.length > 0) {
+   await fs.writeFile(errorFile, JSON.stringify(errors), "utf-8");
+   console.log("\n Not all files successfully converted.");
+  } else {
+   console.log(
+    '\n🎉 All files successfully converted and saved to "./output"!',
+   );
+  }
  } catch (error) {
   console.error("An error occurred during processing:", error.message);
  }

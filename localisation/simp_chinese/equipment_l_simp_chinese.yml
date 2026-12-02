@@ -3796,6 +3796,8 @@
  CZE_train_equipment_1: "387型列車"
  CZE_train_equipment_2: "534型列車"
  CZE_train_equipment_3: "376型裝甲列車"
+ ROM_train_equipment_1: "CFR R230型"
+ ROM_train_equipment_2: "CFR M151型"
  GER_railway_gun_equipment_1: "28cm K 5（E）"
  ENG_railway_gun_equipment_1: "後裝9.2英寸 Mk.XIII型"
  ENG_railway_gun_equipment_1_short: "後裝9.2英寸"

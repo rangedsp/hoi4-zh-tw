@@ -296,6 +296,7 @@
  purchase_ships_sov: "向[SOV.GetFlag]购买[SOV.GetAdjective]老式战列舰"
  purchase_ships_ger: "向[GER.GetFlag]购买[GER.GetAdjective]老式U艇"
  purchase_ships_usa: "向[USA.GetFlag]购买[USA.GetAdjective]老式驱逐舰"
+ purchase_ships_ita: "[ITA.GetFlag]购买老式[ITA.GetAdjective]驱逐舰"
  #### Generic Refit Civilian Ships ####
  generic_refit_civilian_ships_category: "民用船只改装军舰"
  generic_refit_civilian_ships_category_desc: "我国现存舰队实际上没法用来指望去与海军大国竞争，因此只能去改装民用船只，以此为军事目的扩编舰队。"

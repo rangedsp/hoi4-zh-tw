@@ -282,6 +282,7 @@
  purchase_ships_sov: "向[SOV.GetFlag]購買[SOV.GetAdjective]老式戰列艦"
  purchase_ships_ger: "向[GER.GetFlag]購買[GER.GetAdjective]老式U艇"
  purchase_ships_usa: "向[USA.GetFlag]購買[USA.GetAdjective]老式驅逐艦"
+ purchase_ships_ita: "[ITA.GetFlag]購買老式[ITA.GetAdjective]驅逐艦"
  generic_refit_civilian_ships_category: "民用船隻改裝軍艦"
  generic_refit_civilian_ships_category_desc: "我國現存艦隊實際上沒法用來指望去與海軍大國競爭，因此只能去改裝民用船隻，以此為軍事目的擴編艦隊。"
  refit_to_destroyer: "改裝艦艇為驅逐艦"
