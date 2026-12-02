@@ -1,4 +1,5 @@
-$TargetDir = "../mod"
+# $TargetDir = "../mod"
+$TargetDir = "C:\Users\oO\OneDrive\Documents\Paradox Interactive\Hearts of Iron IV\mod\pdx_167995\2fb554f0-e250-11f1-83e4-9f01921f17cd"
 
 Get-ChildItem -Path $TargetDir -File -Recurse -Filter "*.txt" | ForEach-Object {
     (Get-Content -LiteralPath $_.FullName -Raw) | Set-Content -LiteralPath $_.FullName -Encoding UTF8BOM -NoNewline

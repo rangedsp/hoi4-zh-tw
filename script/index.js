@@ -5,7 +5,7 @@ import { stringify, parseDocument, Document } from "yaml";
 
 // Define your folder paths
 const INPUT_DIR = "./input";
-const OUTPUT_DIR = "../localisation/simp_chinese";
+const OUTPUT_DIR = "../mod/localisation/simp_chinese";
 const errorFile = "./errors.txt";
 
 // Initialize the converter (Simplified Chinese to Traditional Chinese - Taiwan standard)
